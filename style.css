@@ -824,9 +824,10 @@ body.imprints-page {
 
 .mag-hero__actions {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: 1fr;
   gap: 18px;
-  max-width: 520px; /* controls overall group width */
+  max-width: 260px; /* controls overall group width */
+  margin-inline: auto;
 }
 @media (max-width: 520px) {
   .mag-hero__actions {
