@@ -1617,3 +1617,29 @@ body.imprints-page {
 .theme-note a:hover {
     text-decoration: underline;
 }
+
+/* ---------- COOKIE CONSENT BANNER ---------- */
+
+#cookie-consent-banner {
+    position: fixed;
+    left: 20px;
+    right: 20px;
+    bottom: 20px;
+    z-index: 9999;
+
+    padding: 20px;
+    background: #ffffff;
+    color: #000000;
+    border: 1px solid #cccccc;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+#cookie-consent-banner p {
+    margin: 0 0 15px;
+}
+
+#cookie-consent-banner button {
+    margin-right: 10px;
+    padding: 10px 16px;
+    cursor: pointer;
+}
